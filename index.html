@@ -196,6 +196,8 @@
   .pubs li { margin-bottom: .6rem; }
   .pubs .venue { color: var(--muted); }
   .note { margin: .9rem 0 0; font-size: .86rem; color: var(--muted); }
+  .cert { margin-top: .65rem; }
+  .cert strong { color: var(--ink); }
 
   footer {
     margin-top: 48px;
@@ -327,8 +329,11 @@
     .bullets li { margin-bottom: .45mm; break-inside: avoid; }
     .stack { font-size: 7.6pt; margin-top: .7mm; break-before: avoid; }
     .pubs { font-size: 8.1pt; padding-left: 4.5mm; }
-    .pubs li { margin-bottom: .7mm; break-inside: avoid; }
+    .pubs li { margin-bottom: .4mm; break-inside: avoid; }
     .note { font-size: 7.9pt; margin: .5mm 0 0; }
+    .pubs, .skills, .note, .cert, section:has(#languages) p { line-height: 1.18; }
+    .skills { gap: .1rem 4mm; }
+    .cert { margin-top: .5mm; }
     .edu { margin-bottom: 2mm; break-inside: avoid; }
     .edu h3 { font-size: 9.4pt; }
     .edu p { font-size: 8.1pt; }
@@ -517,6 +522,7 @@
         </div>
         <p>GPA 3.75 / 4.00 · Graduated 3rd in class.</p>
       </div>
+      <p class="note cert"><strong>Certifications</strong> — Professional Scrum Master I (Scrum.org)</p>
     </section>
 
     <section class="reveal" aria-labelledby="skills">
